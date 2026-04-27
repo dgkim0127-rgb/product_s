@@ -1,0 +1,46 @@
+# pubspec.yaml ✅ 최종(FlutterFire 세트 버전으로 정리)
+name: product_s
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # ✅ FlutterFire (BoM 권장 세트로 맞춤)
+  firebase_core: ^4.4.0
+  firebase_auth: ^6.1.4
+  cloud_firestore: ^6.1.2
+  firebase_storage: ^13.0.6
+  desktop_multi_window: 0.2.1
+
+  # 기타
+  image_picker: ^1.1.2
+  http: ^1.2.2
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  device_info_plus: ^10.0.0
+  package_info_plus: ^8.0.0
+  flutter_staggered_grid_view: ^0.7.0
+  pdf: ^3.12.0
+  printing: ^5.14.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/NotoSansKR-Regular.ttf
+    - assets/fonts/NotoSansKR-Bold.ttf
